@@ -8,7 +8,7 @@ No coding skills are required to generate and custom a Planet, as many efforts h
 
 Feel free to contact me (see below), and let's see what can be done...
 
-**Wanna participate ?**
+**Want to participate ?**
 
 Again, feel free to contact me ! While some part of the source code might be quite hard to get-in (mostly concerning UI and procedural mesh generation), there's some very interesting elements concerning the Math part (3D Perlin Noise, going from cartesian 3D space to 2D spherical map...)
 

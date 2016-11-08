@@ -1,4 +1,4 @@
-# Tutorial 1 - Generate Planet Data Files
+# Step 1 - Generate Planet Data Files
 
 ## Intro
 

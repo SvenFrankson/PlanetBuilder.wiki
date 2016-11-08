@@ -18,13 +18,13 @@ Clic Window > PlanetDataGenerator
 
 ### 2) Pick a PlanetName and Size
 
-**PlanetName** will be the name of the folder containing the planet data files. 
+**PlanetName** will be the name of the folder containing the planet data files.
+ 
 **Degree** is the log2 of the side of the cube-shaped 2D map.
 
-Degree = 6 means the equator is 256 blocks long.
-Degree = 7 means the equator is 512 blocks long.
+Degree = 6 means the equator is 256 blocks long.  
+Degree = 7 means the equator is 512 blocks long.  
 Degree = 8 means the equator is 1024 blocks long.
-And so on...
 
 It is wise to try small values at first (Degree = 7 max), as the computation time will grow exponentially with the planet size.
 
